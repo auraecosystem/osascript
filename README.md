@@ -1,4 +1,4 @@
-# @7c/osascript
+# osascript
 
 A modern TypeScript/Node.js library for executing AppleScript commands on macOS. This library provides both Promise-based execution and fire-and-forget functionality for AppleScript commands.
 
